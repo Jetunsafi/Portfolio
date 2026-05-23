@@ -1,0 +1,128 @@
+{
+  "personal": {
+    "address": "Ahmedabad, Gujarat, India",
+    "email": "jetunsafi@gmail.com",
+    "github": "https://github.com/Jetunsafi",
+    "linkedin": "https://www.linkedin.com/in/jetun-safi-96a345336",
+    "name": "Jetun Ruchir Safi",
+    "phone": "+91 7990686784",
+    "tagline": "Building real-world web apps | Open to Internships & Entry-Level Roles",
+    "title": "Full Stack Developer & BCA Student"
+  },
+  "about": "Third-year BCA student with hands-on experience building web applications and managing databases. Skilled in Python, Flask, HTML, CSS, JavaScript, and XAMPP/Oracle. I build things that solve real problems from event management systems to college result portals. Always exploring new technologies and ready to contribute in a collaborative, fast-paced environment.",
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "JG University, Ahmedabad, Gujarat",
+      "year": "2023 - 2026 (Expected)",
+      "score": "CGPA: 8.2 (As of April 2025)"
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC)",
+      "institution": "A-One Higher Secondary English Medium School, Ahmedabad",
+      "year": "2023",
+      "score": "84%"
+    },
+    {
+      "degree": "Secondary School Certificate (SSC)",
+      "institution": "A-One Higher Secondary English Medium School, Ahmedabad",
+      "year": "2021",
+      "score": "78%"
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "C",
+      "C++",
+      "Java",
+      "JavaScript"
+    ],
+    "web": [
+      "HTML5",
+      "CSS3",
+      "Flask",
+      "REST APIs"
+    ],
+    "database": [
+      "MySQL",
+      "SQL",
+      "RDBMS",
+      "XAMPP",
+      "Oracle"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      ".NET (basic)",
+      "Cloud Computing"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Decora - Event Management System",
+      "type": "Mini Project",
+      "tech": [
+        "Python (Flask)",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "XAMPP"
+      ],
+      "description": "A full-stack web-based event management system with event listing, registration workflows, and dynamic frontend pages.",
+      "link": "",
+      "github": ""
+    },
+    {
+      "name": "GradeSphere - College Result Management System",
+      "type": "Academic Project",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "XAMPP",
+        "Oracle"
+      ],
+      "description": "Web-based exam result system with student grade entry, report generation, and database-driven backend logic.",
+      "link": "http://gradesphere.lovestoblog.com",
+      "github": ""
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Python Programming",
+      "issuer": "Self-Learning (YouTube & Academic Practice)",
+      "year": "2024",
+      "link": ""
+    },
+    {
+      "name": "AI For Beginners",
+      "issuer": "HP Life | HP Foundation",
+      "year": "2024",
+      "link": "/certificates/HP_LIFE_Certificate_–_AI_for_Beginners_.pdf"
+    },
+    {
+      "name": "Introduction to C++",
+      "issuer": "SimpLearn | SkillUp",
+      "year": "2024",
+      "link": "/certificates/DOC-20251126-WA0002..pdf"
+    }
+  ],
+  "coursework": [
+    "Cloud Computing",
+    "Information Security",
+    "Software Project Management",
+    "Web Technologies",
+    "Data Structures & Algorithms",
+    "Database Management Systems (DBMS)"
+  ],
+  "strengths": [
+    "Quick learner with strong adaptability",
+    "Good communication skills",
+    "Problem-solving mindset",
+    "Ability to work independently and in teams"
+  ]
+}
