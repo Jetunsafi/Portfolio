@@ -7,7 +7,7 @@ app = Flask(__name__, static_folder='static', template_folder='templates')
 CORS(app)
 
 DATA_FILE = 'data.json'
-ADMIN_PASSWORD = 'jetun@2025'
+ADMIN_PASSWORD = ''
 CERT_FOLDER = 'certificates'
 
 os.makedirs(CERT_FOLDER, exist_ok=True)
